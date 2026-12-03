@@ -9,19 +9,19 @@ if answer.strip().lower() in ["software developer", "video editor"]:
 
 elif answer.strip().lower() in ["i don't know", "i'll think about it"]:
     question = "How old are you? "
-    answer = int(input(question))
+    age = int(input(question))
 
-    if answer <= 13 and answer >= 0:
+    if age <= 13 and age >= 0:
         print("Decide your future now.")
 
-    elif answer <= 18 and answer >= 14:
+    elif age <= 18 and age >= 14:
         print("You have to lock in.")
 
-    elif answer >= 19:
+    elif age >= 19:
         print("It's not too late to change your life.")
 
     else:
-        print("Do you have a brain at all?")
+        print("Provide valid answers.")
 
 else:
-    print("Are you an alien?")
+    print("Provide a valid response")
