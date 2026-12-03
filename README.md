@@ -4,12 +4,13 @@ My first Python exercises as I learn to become an AI engineer. I'm starting with
 
 ## Files
 
-- **lesson_1.py**: a function that greets a person by name
-- **lesson_2.py**: functions with two inputs, and a loop that greets a list of people
-- **newproject1.py**: - asks for your name and age, then uses if/elif/else to say whether you're a kid, a teenager or an adult
--**newproject2.py**:- a for loop that counts in steps of 2 and uses break to stop when it reaches 4
-- **newproject3.py** : asks the user if he/she is serious then uses if/elif/ which conatains a list to motivate the user and else to ask for a valid response 
-- **newproject4.py**: asks who you want to become in future, then gives a personalised message based on your answer and your age  
+- **greet_user.py**: a function that greets a person by name
+- **functions_and_greetings.py**: functions with two inputs, and a loop that greets a list of people
+- **age_group_classifier.py**: asks for your name and age, then uses if/elif/else to say whether you're a kid, a teenager or an adult
+- **for_loop_with_break.py**: a for loop that counts in steps of 2 and uses break to stop when it reaches 4
+- **yes_no_response_handler.py**: asks whether the user is serious, accepts several alternative answers from a list, replies with a motivating message, and asks for a valid response otherwise
+- **career_and_age_advisor.py**: asks who you want to become in future, then gives a personalised message based on your answer and your age
+
 ## Next goals
 
 - Learn more Python: classes, files and libraries
