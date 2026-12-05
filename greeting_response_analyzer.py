@@ -22,7 +22,7 @@ elif greetings in ["what's up", "hey nate"]:
     question = input("How will you respond to this greeting? ").strip().lower()
 
     if question == "just chilling":
-        print("Aura farming 🔥👌")
+        print("Aura farming ")
 
     elif question == "what's up":
         print("You are a noobie")
