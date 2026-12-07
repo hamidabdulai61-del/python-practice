@@ -13,6 +13,8 @@ My first Python exercises as I learn to become an AI engineer. I'm starting with
 - **birth_month_identity_check.py**: asks for a date of birth (DD/MM) and a name, then uses nested if/elif/else to respond differently depending on whether the person was born in January and whether the name is recognised
 - **name_login_loop.py**: a while loop that keeps asking for a name until the correct one is entered, then logs the user in and exits the loop with break
 - **greeting_response_analyzer.py**: sorts a greeting into casual or advanced, then asks how the user would respond and gives a different reaction to each answer, using nested if/elif/else
+- **function_parameters_and_arguments.py**: defines functions with one and three parameters and calls them with different arguments, with comments explaining the difference between a parameter and an argument
+
 ## Next goals
 
 - Learn more Python: classes, files and libraries
